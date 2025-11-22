@@ -50,7 +50,7 @@ logger = logging.getLogger(__name__)
 # ==================== HELPER FUNCTIONS ====================
 
 async def get_user_by_email(email: str):
-    return await db.users.find_one({\"email\": email})
+    return await db.users.find_one({"email": email})
 
 async def get_user_by_id(user_id: str):
     if not ObjectId.is_valid(user_id):
