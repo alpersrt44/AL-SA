@@ -23,7 +23,7 @@ const Header = ({ isAuthenticated, onLogout }) => {
           {/* Logo */}
           <Link to="/" className="flex items-center">
             <div className="bg-[#FFD000] px-4 py-2 rounded">
-              <h1 className="text-2xl font-bold text-[#002C5F]">sahibinden.com</h1>
+              <h1 className="text-2xl font-bold text-[#002C5F]">al-sa.com</h1>
             </div>
           </Link>
 

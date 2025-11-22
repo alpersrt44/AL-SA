@@ -1,226 +1,148 @@
-// Mock data for sahibinden.com clone
+// ===========================
+// 1) CATEGORIES (ANA KATEGORİLER)
+// ===========================
 
 export const categories = [
-  { id: 1, name: 'Emlak', icon: 'Home', slug: 'emlak', color: '#3b82f6' },
-  { id: 2, name: 'Vasıta', icon: 'Car', slug: 'vasita', color: '#10b981' },
-  { id: 3, name: 'İkinci El ve Sıfır Alışveriş', icon: 'ShoppingBag', slug: 'alisveris', color: '#f59e0b' },
-  { id: 4, name: 'İş İlanları', icon: 'Briefcase', slug: 'is-ilanlari', color: '#8b5cf6' },
-  { id: 5, name: 'Hizmetler', icon: 'Wrench', slug: 'hizmetler', color: '#ec4899' },
-  { id: 6, name: 'Özel Ders Verenler', icon: 'GraduationCap', slug: 'ozel-ders', color: '#06b6d4' },
-  { id: 7, name: 'Hayvanlar Alemi', icon: 'Dog', slug: 'hayvanlar', color: '#84cc16' },
-  { id: 8, name: 'Yedek Parça & Aksesuar', icon: 'Cog', slug: 'yedek-parca', color: '#6366f1' },
+  { id: 1, name: "Emlak", icon: "Home", slug: "emlak", color: "#3b82f6" },
+  { id: 2, name: "Vasıta", icon: "Car", slug: "vasita", color: "#10b981" },
+  { id: 3, name: "İkinci El & Sıfır Alışveriş", icon: "ShoppingBag", slug: "alisveris", color: "#f59e0b" },
+  { id: 4, name: "İş İlanları", icon: "Briefcase", slug: "is-ilanlari", color: "#8b5cf6" },
+  { id: 5, name: "Hizmetler", icon: "Wrench", slug: "hizmetler", color: "#ec4899" },
+  { id: 6, name: "Özel Ders", icon: "GraduationCap", slug: "ozel-ders", color: "#06b6d4" },
+  { id: 7, name: "Hayvanlar Alemi", icon: "Dog", slug: "hayvanlar", color: "#84cc16" },
+  { id: 8, name: "Yedek Parça & Aksesuar", icon: "Cog", slug: "yedek-parca", color: "#6366f1" },
+  { id: 9, name: "Eğlence & Hobiler", icon: "PartyPopper", slug: "eglence-hobi", color: "#14b8a6" },
+  { id: 10, name: "Konut & Yaşam", icon: "Building", slug: "konut-yasam", color: "#22c55e" },
 ];
+
+
+// ===========================
+// 2) SUB CATEGORIES (ALT KATEGORİLER)
+// ===========================
 
 export const subCategories = {
   emlak: [
-    { id: 11, name: 'Konut', slug: 'konut' },
-    { id: 12, name: 'İş Yeri', slug: 'is-yeri' },
-    { id: 13, name: 'Arsa', slug: 'arsa' },
-    { id: 14, name: 'Konut Projeleri', slug: 'konut-projeleri' },
-    { id: 15, name: 'Bina', slug: 'bina' },
-    { id: 16, name: 'Turistik Tesis', slug: 'turistik-tesis' },
+    { id: 11, name: "Satılık Konut", slug: "satilik-konut" },
+    { id: 12, name: "Kiralık Konut", slug: "kiralik-konut" },
+    { id: 13, name: "Günlük Kiralık", slug: "gunluk-kiralik" },
+    { id: 14, name: "Satılık Villa", slug: "satilik-villa" },
+    { id: 15, name: "Kiralık Villa", slug: "kiralik-villa" },
+    { id: 16, name: "Satılık Müstakil Ev", slug: "satilik-mustakil-ev" },
+    { id: 17, name: "Kiralık Müstakil Ev", slug: "kiralik-mustakil-ev" },
+    { id: 18, name: "Satılık Yazlık", slug: "satilik-yazlik" },
+    { id: 19, name: "Kiralık Yazlık", slug: "kiralik-yazlik" },
+
+    { id: 21, name: "İş Yeri - Satılık", slug: "is-yeri-satilik" },
+    { id: 22, name: "İş Yeri - Kiralık", slug: "is-yeri-kiralik" },
+    { id: 23, name: "Plaza & Ofis", slug: "plaza-ofis" },
+    { id: 24, name: "Dükkan & Mağaza", slug: "dukkan-magaza" },
+    { id: 25, name: "Depo & Antrepo", slug: "depo-antrepo" },
+    { id: 26, name: "Atölye", slug: "atolye" },
+
+    { id: 31, name: "Arsa", slug: "arsa" },
+    { id: 32, name: "Tarla", slug: "tarla" },
+    { id: 33, name: "Bağ & Bahçe", slug: "bag-bahce" },
+    { id: 34, name: "Zeytinlik", slug: "zeytinlik" },
+    { id: 35, name: "Sanayi Arsası", slug: "sanayi-arsasi" },
+
+    { id: 41, name: "Yurt", slug: "yurt" },
+    { id: 42, name: "Prefabrik Ev", slug: "prefabrik-ev" },
+    { id: 43, name: "Tiny House", slug: "tiny-house" },
+    { id: 44, name: "Dağ Evi", slug: "dag-evi" },
+    { id: 45, name: "Konut Projeleri", slug: "konut-projeleri" },
   ],
+
   vasita: [
-    { id: 21, name: 'Otomobil', slug: 'otomobil' },
-    { id: 22, name: 'Arazi, SUV & Pickup', slug: 'arazi-suv-pickup' },
-    { id: 23, name: 'Motosiklet', slug: 'motosiklet' },
-    { id: 24, name: 'Minivan & Panelvan', slug: 'minivan-panelvan' },
-    { id: 25, name: 'Ticari Araçlar', slug: 'ticari-araclar' },
-    { id: 26, name: 'Kiralık Araçlar', slug: 'kiralik-araclar' },
+    { id: 51, name: "Otomobil", slug: "otomobil" },
+    { id: 52, name: "Arazi & SUV", slug: "arazi-suv" },
+    { id: 53, name: "Pickup", slug: "pickup" },
+    { id: 54, name: "Motosiklet", slug: "motosiklet" },
+    { id: 55, name: "ATV & UTV", slug: "atv-utv" },
+    { id: 56, name: "Kamyon", slug: "kamyon" },
+    { id: 57, name: "Tır", slug: "tir" },
+    { id: 58, name: "Otobüs & Minibüs", slug: "otobus-minibus" },
+    { id: 59, name: "Tekne & Yat", slug: "tekne-yat" },
+    { id: 60, name: "Kiralık Araçlar", slug: "kiralik-araclar" },
   ],
+
   alisveris: [
-    { id: 31, name: 'Elektronik', slug: 'elektronik' },
-    { id: 32, name: 'Bilgisayar', slug: 'bilgisayar' },
-    { id: 33, name: 'Cep Telefonu', slug: 'cep-telefonu' },
-    { id: 34, name: 'Ev & Bahçe', slug: 'ev-bahce' },
-    { id: 35, name: 'Giyim & Aksesuar', slug: 'giyim-aksesuar' },
+    { id: 101, name: "Elektronik", slug: "elektronik" },
+    { id: 102, name: "Bilgisayar", slug: "bilgisayar" },
+    { id: 103, name: "Cep Telefonu", slug: "cep-telefonu" },
+    { id: 104, name: "Tablet", slug: "tablet" },
+    { id: 105, name: "Televizyon", slug: "televizyon" },
+    { id: 106, name: "Ev & Bahçe", slug: "ev-bahce" },
+    { id: 107, name: "Oyun Konsolu", slug: "oyun-konsolu" },
+    { id: 108, name: "Giyim & Aksesuar", slug: "giyim-aksesuar" },
+    { id: 109, name: "Bebek Ürünleri", slug: "bebek-urunleri" },
+    { id: 110, name: "Koleksiyon", slug: "koleksiyon" },
+  ],
+
+  "is-ilanlari": [
+    { id: 121, name: "Tam Zamanlı", slug: "tam-zamanli" },
+    { id: 122, name: "Yarı Zamanlı", slug: "yari-zamanli" },
+    { id: 123, name: "Uzaktan Çalışma", slug: "uzaktan-calisma" },
+    { id: 124, name: "Staj İlanları", slug: "staj" },
+    { id: 125, name: "Serbest Çalışma", slug: "freelance" },
+  ],
+
+  hizmetler: [
+    { id: 141, name: "Temizlik", slug: "temizlik" },
+    { id: 142, name: "Tamirat & Tadilat", slug: "tamirat-tadilat" },
+    { id: 143, name: "Nakliye", slug: "nakliye" },
+    { id: 144, name: "Boyacı", slug: "boyaci" },
+    { id: 145, name: "Özel Şoför", slug: "ozel-sofor" },
+    { id: 146, name: "Evde Bakım", slug: "evde-bakim" },
+    { id: 147, name: "Organizasyon", slug: "organizasyon" },
+  ],
+
+  "ozel-ders": [
+    { id: 161, name: "Matematik", slug: "matematik" },
+    { id: 162, name: "İngilizce", slug: "ingilizce" },
+    { id: 163, name: "Fizik", slug: "fizik" },
+    { id: 164, name: "Kimya", slug: "kimya" },
+    { id: 165, name: "Müzik", slug: "muzik" },
+    { id: 166, name: "Spor", slug: "spor" },
+  ],
+
+  hayvanlar: [
+    { id: 181, name: "Köpek", slug: "kopek" },
+    { id: 182, name: "Kedi", slug: "kedi" },
+    { id: 183, name: "Kuş", slug: "kus" },
+    { id: 184, name: "Balık", slug: "balik" },
+    { id: 185, name: "Sürüngen", slug: "surungen" },
+    { id: 186, name: "Çiftlik Hayvanları", slug: "ciftlik-hayvanlari" },
+  ],
+
+  "yedek-parca": [
+    { id: 201, name: "Otomobil Parçaları", slug: "otomobil-parcalari" },
+    { id: 202, name: "Motosiklet Parçaları", slug: "motosiklet-parcalari" },
+    { id: 203, name: "Lastik & Jant", slug: "lastik-jant" },
+    { id: 204, name: "Ses Sistemleri", slug: "ses-sistemleri" },
+    { id: 205, name: "Aksesuar", slug: "aksesuar" },
   ],
 };
 
-export const listings = [
-  {
-    id: 1,
-    title: 'Beylikdüzü\'nde Satılık Lüks Daire 3+1',
-    category: 'emlak',
-    subCategory: 'konut',
-    price: 4500000,
-    location: 'İstanbul, Beylikdüzü',
-    date: '2025-01-15',
-    images: [
-      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800',
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800',
-    ],
-    description: '150 m2, Deniz manzaralı, Asansörlü, Otoparklı, Güvenlikli site içerisinde.',
-    seller: {
-      name: 'Ahmet Yılmaz',
-      phone: '0532 123 4567',
-      isVerified: true,
-    },
-    features: {
-      'Oda Sayısı': '3+1',
-      'Metrekare': '150 m²',
-      'Bina Yaşı': '2',
-      'Kat': '5',
-      'Isıtma': 'Kombi (Doğalgaz)',
-    },
-    views: 1250,
-    isFavorite: false,
-    isUrgent: false,
-  },
-  {
-    id: 2,
-    title: '2020 Model BMW 320i',
-    category: 'vasita',
-    subCategory: 'otomobil',
-    price: 1850000,
-    location: 'Ankara, Çankaya',
-    date: '2025-01-18',
-    images: [
-      'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800',
-      'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800',
-    ],
-    description: 'Garaj arabası, bakımlı, full+full, tek elden, hasar kaydı yok.',
-    seller: {
-      name: 'Mehmet Kaya',
-      phone: '0533 234 5678',
-      isVerified: true,
-    },
-    features: {
-      'Yıl': '2020',
-      'Kilometre': '45.000 km',
-      'Vites': 'Otomatik',
-      'Yakıt': 'Dizel',
-      'Motor Gücü': '190 HP',
-    },
-    views: 2340,
-    isFavorite: false,
-    isUrgent: true,
-  },
-  {
-    id: 3,
-    title: 'iPhone 15 Pro Max 256GB',
-    category: 'alisveris',
-    subCategory: 'cep-telefonu',
-    price: 65000,
-    location: 'İzmir, Karşıyaka',
-    date: '2025-01-20',
-    images: [
-      'https://images.unsplash.com/photo-1678652197950-91e3dd2638c5?w=800',
-      'https://images.unsplash.com/photo-1678685888221-cda773a3dcdb?w=800',
-    ],
-    description: 'Sıfır ayarında, kutusunda, faturalı, garantili.',
-    seller: {
-      name: 'Ayşe Demir',
-      phone: '0534 345 6789',
-      isVerified: false,
-    },
-    features: {
-      'Marka': 'Apple',
-      'Model': 'iPhone 15 Pro Max',
-      'Hafıza': '256 GB',
-      'Renk': 'Doğal Titanyum',
-      'Durum': 'Sıfır',
-    },
-    views: 890,
-    isFavorite: false,
-    isUrgent: false,
-  },
-  {
-    id: 4,
-    title: 'Full Stack Developer - Remote',
-    category: 'is-ilanlari',
-    subCategory: 'yazilim',
-    price: null,
-    location: 'İstanbul, Kadıköy',
-    date: '2025-01-21',
-    images: [
-      'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800',
-    ],
-    description: 'React, Node.js ve MongoDB deneyimi olan Full Stack Developer aranıyor. Uzaktan çalışma imkanı.',
-    seller: {
-      name: 'Tech Şirket A.Ş.',
-      phone: '0212 345 6789',
-      isVerified: true,
-    },
-    features: {
-      'Pozisyon': 'Full Stack Developer',
-      'Çalışma Şekli': 'Tam Zamanlı',
-      'Deneyim': '3+ yıl',
-      'Eğitim': 'Üniversite',
-    },
-    views: 1450,
-    isFavorite: false,
-    isUrgent: false,
-  },
-  {
-    id: 5,
-    title: 'Ankara\'da Satılık Villa 5+2',
-    category: 'emlak',
-    subCategory: 'konut',
-    price: 12500000,
-    location: 'Ankara, Oran',
-    date: '2025-01-16',
-    images: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800',
-      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800',
-    ],
-    description: '450 m2, müstakil, havuzlu, özel bahçe, lüks villa.',
-    seller: {
-      name: 'Can Öztürk',
-      phone: '0535 456 7890',
-      isVerified: true,
-    },
-    features: {
-      'Oda Sayısı': '5+2',
-      'Metrekare': '450 m²',
-      'Bina Yaşı': '5',
-      'Kat': 'Müstakil',
-      'Isıtma': 'Merkezi',
-    },
-    views: 3200,
-    isFavorite: false,
-    isUrgent: true,
-  },
-  {
-    id: 6,
-    title: '2019 Honda Civic 1.6i VTEC',
-    category: 'vasita',
-    subCategory: 'otomobil',
-    price: 1150000,
-    location: 'İzmir, Bornova',
-    date: '2025-01-19',
-    images: [
-      'https://images.unsplash.com/photo-1590362891991-f776e747a588?w=800',
-    ],
-    description: 'Az kilometre, temiz, ikinci el araç.',
-    seller: {
-      name: 'Zeynep Arslan',
-      phone: '0536 567 8901',
-      isVerified: false,
-    },
-    features: {
-      'Yıl': '2019',
-      'Kilometre': '65.000 km',
-      'Vites': 'Manuel',
-      'Yakıt': 'Benzin',
-      'Motor Gücü': '125 HP',
-    },
-    views: 780,
-    isFavorite: false,
-    isUrgent: false,
-  },
-];
+
+// ===========================
+// 3) CITIES (ALFABETİK 81 ŞEHİR)
+// ===========================
 
 export const cities = [
-  'Adana', 'Adıyaman', 'Afyonkarahisar', 'Ağrı', 'Amasya', 'Ankara', 'Antalya',
-  'Artvin', 'Aydın', 'Balıkesir', 'Bilecik', 'Bingöl', 'Bitlis', 'Bolu', 'Burdur',
-  'Bursa', 'Çanakkale', 'Çankırı', 'Çorum', 'Denizli', 'Diyarbakır', 'Edirne',
-  'Elazığ', 'Erzincan', 'Erzurum', 'Eskişehir', 'Gaziantep', 'Giresun', 'Gümüşhane',
-  'Hakkari', 'Hatay', 'Isparta', 'Mersin', 'İstanbul', 'İzmir', 'Kars', 'Kastamonu',
-  'Kayseri', 'Kırklareli', 'Kırşehir', 'Kocaeli', 'Konya', 'Kütahya', 'Malatya',
-  'Manisa', 'Kahramanmaraş', 'Mardin', 'Muğla', 'Muş', 'Nevşehir', 'Niğde', 'Ordu',
-  'Rize', 'Sakarya', 'Samsun', 'Siirt', 'Sinop', 'Sivas', 'Tekirdağ', 'Tokat',
-  'Trabzon', 'Tunceli', 'Şanlıurfa', 'Uşak', 'Van', 'Yozgat', 'Zonguldak', 'Aksaray',
-  'Bayburt', 'Karaman', 'Kırıkkale', 'Batman', 'Şırnak', 'Bartın', 'Ardahan',
-  'Iğdır', 'Yalova', 'Karabük', 'Kilis', 'Osmaniye', 'Düzce'
+  "Adana","Adıyaman","Afyonkarahisar","Ağrı","Aksaray","Amasya","Ankara","Antalya","Ardahan",
+  "Artvin","Aydın","Balıkesir","Bartın","Batman","Bayburt","Bilecik","Bingöl","Bitlis","Bolu",
+  "Burdur","Bursa","Çanakkale","Çankırı","Çorum","Denizli","Diyarbakır","Düzce","Edirne","Elazığ",
+  "Erzincan","Erzurum","Eskişehir","Gaziantep","Giresun","Gümüşhane","Hakkari","Hatay","Iğdır",
+  "Isparta","İstanbul","İzmir","Kahramanmaraş","Karabük","Karaman","Kars","Kastamonu","Kayseri",
+  "Kırıkkale","Kırklareli","Kırşehir","Kilis","Kocaeli","Konya","Kütahya","Malatya","Manisa",
+  "Mardin","Mersin","Muğla","Muş","Nevşehir","Niğde","Ordu","Osmaniye","Rize","Sakarya","Samsun",
+  "Siirt","Sinop","Sivas","Şanlıurfa","Şırnak","Tekirdağ","Tokat","Trabzon","Tunceli","Uşak",
+  "Van","Yalova","Yozgat","Zonguldak"
 ];
+
+
+// ===========================
+// 4) LISTINGS (BOŞ - HATA YAPMAMASI İÇİN ZORUNLU)
+// ===========================
+
+export const listings = [];

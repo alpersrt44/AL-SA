@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* About */}
           <div>
-            <h3 className="font-bold text-lg mb-4">sahibinden.com Hakkında</h3>
+            <h3 className="font-bold text-lg mb-4">al-sa.com Hakkında</h3>
             <ul className="space-y-2 text-sm">
               <li>
                 <Link to="/about" className="hover:text-[#FFD000] transition-colors">
@@ -114,7 +114,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-gray-600 mt-8 pt-8 text-center text-sm">
-          <p>&copy; 2025 sahibinden.com - Tüm hakları saklıdır.</p>
+          <p>&copy; 2025 al-sa.com - Tüm hakları saklıdır.</p>
         </div>
       </div>
     </footer>

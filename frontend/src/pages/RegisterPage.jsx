@@ -30,7 +30,7 @@ const RegisterPage = ({ onLogin }) => {
         <CardHeader>
           <CardTitle className="text-center">
             <div className="bg-[#FFD000] inline-block px-6 py-3 rounded mb-4">
-              <h1 className="text-2xl font-bold text-[#002C5F]">sahibinden.com</h1>
+              <h1 className="text-2xl font-bold text-[#002C5F]">al-sa.com</h1>
             </div>
             <h2 className="text-2xl font-bold text-gray-900 mt-4">Kayıt Ol</h2>
           </CardTitle>

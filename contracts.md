@@ -1,4 +1,4 @@
-# Sahibinden.com Clone - API Contracts & Integration Plan
+# Al-Sa.com Clone - API Contracts & Integration Plan
 
 ## Mock Data to Replace
 Currently using `/app/frontend/src/mock/mockData.js` with:
